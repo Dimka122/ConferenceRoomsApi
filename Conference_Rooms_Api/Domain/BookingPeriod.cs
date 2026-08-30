@@ -1,6 +1,6 @@
-﻿using ConferenceRoomBooking.Exceptions;
+﻿using Conference_Rooms_Api.Exceptions;
 
-namespace ConferenceRoomBooking.Domain;
+namespace Conference_Rooms_Api.Domain;
 
 /// <summary>Value object: интервал бронирования. Инкапсулирует правило пересечения.</summary>
 public readonly record struct BookingPeriod(DateTime StartsAtUtc, DateTime EndsAtUtc)
